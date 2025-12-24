@@ -1,0 +1,16 @@
+{
+  "hosting": [
+    {
+      "site": "8x8-workflow",
+      "public": "dist",
+      "ignore": ["firebase.json", "*/.", "*/node_modules/"],
+      "rewrites": [
+        {
+          "source": "*",
+          "destination": "/index.html"
+        }
+      ]
+    }
+  ]
+}
+
